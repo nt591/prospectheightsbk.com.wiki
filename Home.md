@@ -17,3 +17,14 @@ Places to add and confirm with hours and availability
  - Mayfield
  - Guero's
  - Diwan
+ - Lula Bagel
+ - Bagel Pub
+ - Bien Cuit
+ - Silver Rice
+ - Banhmigos
+ - J's Wong
+ - Glady's
+ - Hunky Dory
+ - Little Zelda
+ - Tamra Teahouse
+ - 
